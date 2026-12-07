@@ -24,7 +24,7 @@ dependencies {
     constraints {
         api("org.liquibase:liquibase-core:5.0.4")
         api("com.github.blagerweij:liquibase-sessionlock:1.6.9")
-        api("org.awaitility:awaitility:4.3.0")
+        api("org.awaitility:awaitility:4.4.0")
         api("com.zaxxer:HikariCP:7.1.0")
         api("org.postgresql:postgresql:42.7.15")
     }
